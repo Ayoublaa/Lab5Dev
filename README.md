@@ -16,7 +16,11 @@ L'application intègre également un **menu de sortie** et une **boîte de dialo
 > 🎬 La vidéo ci-dessous montre le fonctionnement complet de l'application :
 > navigation entre les onglets, saisie de valeurs, résultats affichés, et comportement du bouton Retour.
 
-https://github.com/user-attachments/assets/lab5dev.mp4
+
+https://github.com/user-attachments/assets/83bd4e64-b831-43d8-9e0a-872c35aacdad
+
+
+
 
 ---
 
